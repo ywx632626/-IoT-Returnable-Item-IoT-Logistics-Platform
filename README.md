@@ -92,12 +92,11 @@ Copyright © 2026 `[你的名字 / 公司名]`
 - Scheduling: SnailJob
 
 ### Screenshots
-![Dashboard](screenshots/01-dashboard.png)
-![Map](screenshots/02-map.png)
-![Track](screenshots/03-track.png)
-![Rack](screenshots/04-rack.png)
-![Circulation](screenshots/05-circulation.png)
-![Alert](screenshots/06-alert.png)
+![登录 login](screenshots/login.png)
+![数据看板 home](screenshots/home.png)
+![厂区 Map](screenshots/cq.png)
+![警告中心 Track](screenshots/JG.png)
+![资产台账 Rack](screenshots/zctz.png)
 
 ### Source Code & Licensing
 The full source code is not published in this repository. To purchase a source license, request custom development, or arrange deployment, please contact:
