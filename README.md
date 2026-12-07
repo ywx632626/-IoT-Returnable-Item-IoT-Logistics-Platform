@@ -46,8 +46,8 @@
 ### 获取源码 / 商务授权 Source Code & Licensing
 本项目完整源码未在本仓库公开。如需购买源码授权、二次开发或部署交付，请联系：
 
-- 邮箱 Email：`[你的邮箱]`
-- 微信 WeChat：邮件联系后提供 / provided after email contact
+邮箱 Email：[markyang9527@outlook.com]
+微信 WeChat：erp95271314
 
 授权方式：一次性买断 / 按项目授权，具体条款私聊沟通。
 Licensing: one-time buyout or per-project license; terms negotiated privately.
@@ -66,8 +66,8 @@ Copyright © 2026 `[你的名字 / 公司名]`
 > An IoT logistics platform for returnable transit items (racks, totes, pallets, etc.). Hardware tags and terminals feed into the system to close the loop across asset register, positioning, track replay, circulation and alert statistics.
 
 ### Live Demo
-- Demo URL: `[IoT platform demo URL]`
-- Demo account: `[read-only demo account]` / `[demo password]`
+- Demo URL: For those interested, please send me a private message, and then I will provide you with the address and read-only account separately
+  Demo account: For those interested, please send me a private message, and then I will provide you with the address and read-only account separately
 - Note: the demo account is read-only; all data is fictitious sample data and cannot be modified or deleted.
 
 ### Features
@@ -101,8 +101,8 @@ Copyright © 2026 `[你的名字 / 公司名]`
 ### Source Code & Licensing
 The full source code is not published in this repository. To purchase a source license, request custom development, or arrange deployment, please contact:
 
-- Email: `[your email]`
-- WeChat: provided after email contact
+- Email: `[ markyang9527@outlook.com]`
+- WeChat: erp95271314
 
 Licensing: one-time buyout or per-project license; terms negotiated privately.
 
